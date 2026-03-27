@@ -1,0 +1,50 @@
+# --- JAVA & MAVEN ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.stackdump
+*.jks
+*.keystore
+
+# --- SPRING BOOT ---
+*.log
+.mvn/wrapper/maven-wrapper.jar
+application.properties.example
+# Descomentar si usas archivos de log específicos
+# /logs/*
+
+# --- INTELLIJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+# Si usas el plugin de HTTP Client de IntelliJ
+.idea/httpRequests/
+
+# --- VISUAL STUDIO CODE ---
+.vscode/
+bin/
+*.code-workspace
+
+# --- ECLIPSE ---
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+bin/
+
+# --- SISTEMA OPERATIVO ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- HELPERS / WRAPPERS ---
+# No ignoramos el mvnw o gradle-wrapper porque son útiles para CI/CD
+# Pero sí ignoramos los temporales que generan
+.gradle/
+build/
